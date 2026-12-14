@@ -1,0 +1,61 @@
+:root {
+  font-family: 'DM Sans', 'Avenir Next', Avenir, sans-serif;
+  color: #30291f;
+  background: #f7f4ed;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  color-scheme: light;
+
+  --ink: #30291f;
+  --muted: #776e61;
+  --paper: #f7f4ed;
+  --surface: #fffdf8;
+  --line: #e6dfd2;
+  --accent: #a74f36;
+  --accent-dark: #843a27;
+  --accent-soft: #f2e4d9;
+  --gold: #d6a455;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+input,
+select,
+textarea,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 3px solid #d59b4e;
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #fffdf8;
+  background: #a74f36;
+}
