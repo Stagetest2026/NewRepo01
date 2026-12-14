@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A bright, friendly Tic-Tac-Toe game for two players."
+    />
+    <title>XO Club — Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <a class="wordmark" href="./" aria-label="XO Club home">
+          <span class="wordmark-icon" aria-hidden="true">xo</span>
+          <span>little big game</span>
+        </a>
+        <span class="topbar-note"
+          ><span class="online-dot"></span> TWO PLAYER MODE</span
+        >
+      </header>
+
+      <section class="game-layout" aria-labelledby="game-title">
+        <div class="intro">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span> THE CLASSIC, REPLAYED
+          </p>
+          <h1 id="game-title">A little<br />friendly <span>rivalry.</span></h1>
+          <p class="intro-copy">
+            Take turns, make your mark, and get three in a row. Winner gets the
+            bragging rights.
+          </p>
+          <div class="round-chip">
+            <span class="round-sparkle" aria-hidden="true">✳</span> ROUND
+            <span id="round-number">01</span>
+          </div>
+        </div>
+
+        <div class="game-card">
+          <div class="scoreboard" aria-label="Scoreboard">
+            <div class="score-player score-player-x">
+              <span class="player-mark" aria-hidden="true">×</span>
+              <span class="player-name">PLAYER ONE</span>
+              <span class="score" id="score-x">0</span>
+            </div>
+            <div class="score-divider" aria-hidden="true"><span>VS</span></div>
+            <div class="score-player score-player-o">
+              <span class="player-mark" aria-hidden="true">○</span>
+              <span class="player-name">PLAYER TWO</span>
+              <span class="score" id="score-o">0</span>
+            </div>
+          </div>
+
+          <div class="board-heading">
+            <span class="board-label">YOUR MOVE</span>
+            <span
+              class="status"
+              id="game-status"
+              role="status"
+              aria-live="polite"
+              >X's turn</span
+            >
+          </div>
+
+          <div
+            class="board"
+            id="board"
+            role="group"
+            aria-label="Tic-tac-toe board"
+          >
+            <button
+              class="cell"
+              type="button"
+              data-cell="0"
+              aria-label="Row 1, column 1, empty"
+            ></button>
+            <button
+              class="cell"
+              type="button"
+              data-cell="1"
+              aria-label="Row 1, column 2, empty"
+            ></button>
+            <button
+              class="cell"
+              type="button"
+              data-cell="2"
+              aria-label="Row 1, column 3, empty"
+            ></button>
+            <button
+              class="cell"
+              type="button"
+              data-cell="3"
+              aria-label="Row 2, column 1, empty"
+            ></button>
+            <button
+              class="cell"
+              type="button"
+              data-cell="4"
+              aria-label="Row 2, column 2, empty"
+            ></button>
+            <button
+              class="cell"
+              type="button"
+              data-cell="5"
+              aria-label="Row 2, column 3, empty"
+            ></button>
+            <button
+              class="cell"
+              type="button"
+              data-cell="6"
+              aria-label="Row 3, column 1, empty"
+            ></button>
+            <button
+              class="cell"
+              type="button"
+              data-cell="7"
+              aria-label="Row 3, column 2, empty"
+            ></button>
+            <button
+              class="cell"
+              type="button"
+              data-cell="8"
+              aria-label="Row 3, column 3, empty"
+            ></button>
+          </div>
+
+          <div class="card-footer">
+            <span class="turn-hint"
+              ><span class="hint-icon" aria-hidden="true">↵</span> Pick a square
+              to play</span
+            >
+            <button class="text-button" id="reset-scores" type="button">
+              Reset scores
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <button class="new-round-button" id="new-round" type="button">
+          <span aria-hidden="true">↻</span> New round
+        </button>
+        <p>
+          MADE FOR YOUR NEXT COFFEE BREAK <span aria-hidden="true">☕</span>
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
