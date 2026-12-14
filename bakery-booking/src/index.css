@@ -1,0 +1,71 @@
+ :root {
+  --paper: #f8f6f0;
+  --surface: #fffefa;
+  --ink: #25352c;
+  --ink-soft: #46534a;
+  --muted: #72786f;
+  --muted-light: #969b93;
+  --olive: #486447;
+  --olive-dark: #354f36;
+  --olive-soft: #a9b49d;
+  --terracotta: #bd694b;
+  --error: #a7352b;
+  --focus: #9a4b31;
+  --border: #e7e2d8;
+  --border-strong: #d7d0c3;
+  --wash: #f5f1e8;
+  --peach: #f4e2d3;
+  --sage: #e3eadc;
+  --lavender: #e9e3ed;
+  --art-bg: #e9e4d7;
+  --sun: #d9b879;
+  --plate: #fff7e8;
+  --plate-edge: #faf2e3;
+  --shadow: 0 9px 28px rgb(48 51 40 / 6%);
+  --font-body: system-ui, 'Segoe UI', sans-serif;
+  --font-display: Georgia, 'Times New Roman', serif;
+
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button,
+a,
+input,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: var(--paper);
+  background: var(--olive);
+}
